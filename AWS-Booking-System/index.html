@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reservation System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Make a Reservation</h1>
+
+  <form action="book.php" method="post">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+    <input type="text" name="phone" placeholder="Phone Number" required>
+
+    <input type="date" name="date" required>
+    <input type="time" name="time" required>
+
+    <input type="number" name="guests" placeholder="Number of Guests" min="1" required>
+
+    <button type="submit">Confirm Booking</button>
+  </form>
+</div>
+
+</body>
+</html>
